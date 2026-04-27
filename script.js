@@ -1,0 +1,11 @@
+window.addEventListener("scroll", () => {
+  document.querySelectorAll(".card").forEach(card => {
+    let position = card.getBoundingClientRect().top;
+    let screen = window.innerHeight;
+
+    if (position < screen - 50) {
+      card.style.opacity = "1";
+      card.style.transform = "translateY(0)";
+    }
+  });
+});
